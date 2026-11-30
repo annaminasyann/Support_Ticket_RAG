@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "support-ticket-rag"
+version = "1.0.0"
+description = "Retrieval augmented QA over a multilingual SaaS help center, with hybrid retrieval, citations and an evaluation set."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Anna Minasyan" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy==2.5.3",
+    "pandas==3.0.5",
+    "scikit-learn==1.9.1",
+    "rank-bm25==0.2.2",
+    "matplotlib==3.11.2",
+    "httpx==0.29.0",
+    "fastapi==0.165.0",
+    "pydantic==2.13.5",
+    "uvicorn==0.54.0",
+]
+
+[project.optional-dependencies]
+demo = ["streamlit==1.67.0"]
+embeddings = ["sentence-transformers==6.3.0"]
+dev = ["pytest==9.1.1", "ruff==0.17.6", "streamlit==1.67.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

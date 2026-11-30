@@ -1,0 +1,93 @@
+{"qid": "Q001", "question": "How much does the Pro plan cost per month?", "language": "en", "gold": ["KB-001"], "answer_contains": ["$24"], "answerable": true}
+{"qid": "Q002", "question": "Do I need a credit card to try the product?", "language": "en", "gold": ["KB-001"], "answer_contains": ["No card"], "answerable": true}
+{"qid": "Q003", "question": "How big is the discount if I pay yearly instead of monthly?", "language": "en", "gold": ["KB-002"], "answer_contains": ["20%"], "answerable": true}
+{"qid": "Q004", "question": "I paid 10 days ago and want my money back, is that possible?", "language": "en", "gold": ["KB-003"], "answer_contains": ["14 days"], "answerable": true}
+{"qid": "Q005", "question": "How long does it take for a refund to reach my card?", "language": "en", "gold": ["KB-003"], "answer_contains": ["5 to 10 business days"], "answerable": true}
+{"qid": "Q006", "question": "If I move to a cheaper plan, when does it apply?", "language": "en", "gold": ["KB-004"], "answer_contains": ["next billing period"], "answerable": true}
+{"qid": "Q007", "question": "My card was declined, will my website go offline?", "language": "en", "gold": ["KB-005"], "answer_contains": ["stays online", "read-only"], "answerable": true}
+{"qid": "Q008", "question": "How many times do you retry a failed payment?", "language": "en", "gold": ["KB-005"], "answer_contains": ["three times"], "answerable": true}
+{"qid": "Q009", "question": "Where can I add my company VAT number to invoices?", "language": "en", "gold": ["KB-006"], "answer_contains": ["Billing details"], "answerable": true}
+{"qid": "Q010", "question": "Can I pay with PayPal?", "language": "en", "gold": ["KB-007"], "answer_contains": ["PayPal"], "answerable": true}
+{"qid": "Q011", "question": "Do you take bitcoin?", "language": "en", "gold": ["KB-007"], "answer_contains": ["cryptocurrency"], "answerable": true}
+{"qid": "Q012", "question": "What happens to my content after I cancel?", "language": "en", "gold": ["KB-008"], "answer_contains": ["not deleted"], "answerable": true}
+{"qid": "Q013", "question": "Is there a discount for a charity organisation?", "language": "en", "gold": ["KB-009"], "answer_contains": ["30%"], "answerable": true}
+{"qid": "Q014", "question": "What IP address should the A record point to?", "language": "en", "gold": ["KB-010", "KB-011"], "answer_contains": ["203.0.113.10"], "answerable": true}
+{"qid": "Q015", "question": "I changed my DNS yesterday and the domain still shows the old site", "language": "en", "gold": ["KB-011"], "answer_contains": ["48 hours"], "answerable": true}
+{"qid": "Q016", "question": "Is a domain included for free?", "language": "en", "gold": ["KB-012"], "answer_contains": ["first year is free"], "answerable": true}
+{"qid": "Q017", "question": "What do I need to move my domain registration from another registrar?", "language": "en", "gold": ["KB-013"], "answer_contains": ["authorization code", "EPP"], "answerable": true}
+{"qid": "Q018", "question": "How long does a domain transfer take?", "language": "en", "gold": ["KB-013"], "answer_contains": ["5 to 7 days"], "answerable": true}
+{"qid": "Q019", "question": "Can I use shop.mydomain.com for my store site?", "language": "en", "gold": ["KB-014"], "answer_contains": ["CNAME"], "answerable": true}
+{"qid": "Q020", "question": "My domain expired last week, can I still get it back?", "language": "en", "gold": ["KB-015"], "answer_contains": ["grace period"], "answerable": true}
+{"qid": "Q021", "question": "Where do I add MX records for my email provider?", "language": "en", "gold": ["KB-016", "KB-022"], "answer_contains": ["DNS"], "answerable": true}
+{"qid": "Q022", "question": "How often can I change my free acmesites.app address?", "language": "en", "gold": ["KB-017"], "answer_contains": ["30 days"], "answerable": true}
+{"qid": "Q023", "question": "Is https included or do I pay for a certificate?", "language": "en", "gold": ["KB-018"], "answer_contains": ["free SSL"], "answerable": true}
+{"qid": "Q024", "question": "SSL has been pending for two days, what should I check?", "language": "en", "gold": ["KB-019"], "answer_contains": ["CAA"], "answerable": true}
+{"qid": "Q025", "question": "Browser says my page is not fully secure", "language": "en", "gold": ["KB-020"], "answer_contains": ["mixed content"], "answerable": true}
+{"qid": "Q026", "question": "Can I upload an EV certificate I bought?", "language": "en", "gold": ["KB-021"], "answer_contains": ["Business"], "answerable": true}
+{"qid": "Q027", "question": "Do you provide mailboxes like info@mycompany.com?", "language": "en", "gold": ["KB-022"], "answer_contains": ["does not host mailboxes"], "answerable": true}
+{"qid": "Q028", "question": "Who receives messages from my contact form?", "language": "en", "gold": ["KB-023"], "answer_contains": ["site owner"], "answerable": true}
+{"qid": "Q029", "question": "I am not getting emails when someone fills the form", "language": "en", "gold": ["KB-024"], "answer_contains": ["spam folder"], "answerable": true}
+{"qid": "Q030", "question": "My contact form gets lots of bot spam", "language": "en", "gold": ["KB-025"], "answer_contains": ["reCAPTCHA"], "answerable": true}
+{"qid": "Q031", "question": "Which port should I use for my SMTP server?", "language": "en", "gold": ["KB-026"], "answer_contains": ["587"], "answerable": true}
+{"qid": "Q032", "question": "How many undo steps does the editor keep?", "language": "en", "gold": ["KB-028"], "answer_contains": ["50"], "answerable": true}
+{"qid": "Q033", "question": "Can I restore an older version of a page from last month?", "language": "en", "gold": ["KB-028"], "answer_contains": ["Revision history"], "answerable": true}
+{"qid": "Q034", "question": "Can I hide a section only on phones?", "language": "en", "gold": ["KB-029"], "answer_contains": ["mobile"], "answerable": true}
+{"qid": "Q035", "question": "What font formats can I upload?", "language": "en", "gold": ["KB-030"], "answer_contains": ["WOFF2"], "answerable": true}
+{"qid": "Q036", "question": "What is the maximum image size I can upload?", "language": "en", "gold": ["KB-031"], "answer_contains": ["10 MB"], "answerable": true}
+{"qid": "Q037", "question": "Can I upload an mp4 video?", "language": "en", "gold": ["KB-031"], "answer_contains": ["YouTube", "Vimeo"], "answerable": true}
+{"qid": "Q038", "question": "Where do I paste a script into the head of every page?", "language": "en", "gold": ["KB-032"], "answer_contains": ["Custom code"], "answerable": true}
+{"qid": "Q039", "question": "How many people can I invite on the Pro plan?", "language": "en", "gold": ["KB-034", "KB-057"], "answer_contains": ["3 collaborators"], "answerable": true}
+{"qid": "Q040", "question": "Which pages does the AI generator create?", "language": "en", "gold": ["KB-035"], "answer_contains": ["5 pages"], "answerable": true}
+{"qid": "Q041", "question": "How many AI credits do I get on Starter?", "language": "en", "gold": ["KB-036"], "answer_contains": ["50 credits"], "answerable": true}
+{"qid": "Q042", "question": "Do unused AI credits roll over to next month?", "language": "en", "gold": ["KB-036"], "answer_contains": ["do not carry over"], "answerable": true}
+{"qid": "Q043", "question": "Can I use AI generated pictures commercially?", "language": "en", "gold": ["KB-038"], "answer_contains": ["commercial"], "answerable": true}
+{"qid": "Q044", "question": "How many languages can a Business site have?", "language": "en", "gold": ["KB-039"], "answer_contains": ["up to 5"], "answerable": true}
+{"qid": "Q045", "question": "How long should my meta description be?", "language": "en", "gold": ["KB-040"], "answer_contains": ["160 characters"], "answerable": true}
+{"qid": "Q046", "question": "Where is my sitemap?", "language": "en", "gold": ["KB-041"], "answer_contains": ["sitemap.xml"], "answerable": true}
+{"qid": "Q047", "question": "I renamed a page, how do I keep old links working?", "language": "en", "gold": ["KB-042"], "answer_contains": ["301"], "answerable": true}
+{"qid": "Q048", "question": "How do I verify my site with Google Search Console?", "language": "en", "gold": ["KB-043"], "answer_contains": ["TXT record"], "answerable": true}
+{"qid": "Q049", "question": "What uptime do you guarantee?", "language": "en", "gold": ["KB-048"], "answer_contains": ["99.9%"], "answerable": true}
+{"qid": "Q050", "question": "How long are backups kept on the Pro plan?", "language": "en", "gold": ["KB-049"], "answer_contains": ["30 days"], "answerable": true}
+{"qid": "Q051", "question": "How long does restoring a backup take?", "language": "en", "gold": ["KB-050"], "answer_contains": ["15 minutes"], "answerable": true}
+{"qid": "Q052", "question": "The password reset link does not work anymore", "language": "en", "gold": ["KB-052"], "answer_contains": ["60 minutes"], "answerable": true}
+{"qid": "Q053", "question": "I lost my phone with the authenticator app", "language": "en", "gold": ["KB-054"], "answer_contains": ["backup codes"], "answerable": true}
+{"qid": "Q054", "question": "How do I permanently delete my account?", "language": "en", "gold": ["KB-056"], "answer_contains": ["30-day grace period"], "answerable": true}
+{"qid": "Q055", "question": "Can an Editor change billing?", "language": "en", "gold": ["KB-057"], "answer_contains": ["Editors can create", "except billing"], "answerable": true}
+{"qid": "Q056", "question": "How many products can I sell on Starter?", "language": "en", "gold": ["KB-058"], "answer_contains": ["10 products"], "answerable": true}
+{"qid": "Q057", "question": "Do you take a commission on each sale?", "language": "en", "gold": ["KB-058"], "answer_contains": ["transaction fee"], "answerable": true}
+{"qid": "Q058", "question": "Does the store support Apple Pay?", "language": "en", "gold": ["KB-059"], "answer_contains": ["Apple Pay"], "answerable": true}
+{"qid": "Q059", "question": "How long is the download link for an e-book valid?", "language": "en", "gold": ["KB-061"], "answer_contains": ["7 days"], "answerable": true}
+{"qid": "Q060", "question": "Can a customer use two discount codes on one order?", "language": "en", "gold": ["KB-062"], "answer_contains": ["one code"], "answerable": true}
+{"qid": "Q061", "question": "When is the abandoned cart email sent?", "language": "en", "gold": ["KB-063"], "answer_contains": ["1 hour"], "answerable": true}
+{"qid": "Q062", "question": "How long is visitor statistics data stored?", "language": "en", "gold": ["KB-066"], "answer_contains": ["13 months"], "answerable": true}
+{"qid": "Q063", "question": "Where are your servers located for GDPR?", "language": "en", "gold": ["KB-068"], "answer_contains": ["Frankfurt"], "answerable": true}
+{"qid": "Q064", "question": "How many pages can the importer bring over from my old site?", "language": "en", "gold": ["KB-070"], "answer_contains": ["50 pages"], "answerable": true}
+{"qid": "Q065", "question": "My domain is at GoDaddy and forwarding overrides my records", "language": "en", "gold": ["KB-071"], "answer_contains": ["Forwarding"], "answerable": true}
+{"qid": "Q066", "question": "Should the Cloudflare cloud be orange or grey?", "language": "en", "gold": ["KB-073", "KB-046"], "answer_contains": ["grey cloud"], "answerable": true}
+{"qid": "Q067", "question": "My domain was with Google Domains, where do I change DNS now?", "language": "en", "gold": ["KB-076"], "answer_contains": ["Squarespace"], "answerable": true}
+{"qid": "Q068", "question": "Where do I find the measurement ID for analytics?", "language": "en", "gold": ["KB-077"], "answer_contains": ["G-"], "answerable": true}
+{"qid": "Q069", "question": "Is Zapier available on the Starter plan?", "language": "en", "gold": ["KB-081"], "answer_contains": ["Pro and Business"], "answerable": true}
+{"qid": "Q070", "question": "Do I need a Google Maps API key?", "language": "en", "gold": ["KB-083"], "answer_contains": ["25,000"], "answerable": true}
+{"qid": "Q071", "question": "Can I pay with an ArCa card in drams?", "language": "en", "gold": ["KB-091"], "answer_contains": ["ArCa"], "answerable": true}
+{"qid": "Q072", "question": "Ինչպե՞ս վերականգնել գաղտնաբառը", "language": "hy", "gold": ["KB-086"], "answer_contains": ["60 րոպե"], "answerable": true}
+{"qid": "Q073", "question": "Կարո՞ղ եմ գումարս հետ ստանալ վճարելուց մեկ շաբաթ անց", "language": "hy", "gold": ["KB-085"], "answer_contains": ["14 օրվա"], "answerable": true}
+{"qid": "Q074", "question": "Ի՞նչ DNS գրառումներ ավելացնեմ դոմենը միացնելու համար", "language": "hy", "gold": ["KB-087"], "answer_contains": ["203.0.113.10"], "answerable": true}
+{"qid": "Q075", "question": "Քանի՞ պահուստային կոդ եք տալիս 2FA-ի համար", "language": "hy", "gold": ["KB-088"], "answer_contains": ["10 պահուստային"], "answerable": true}
+{"qid": "Q076", "question": "Քանի՞ օր են պահվում պատճենները Business պլանում", "language": "hy", "gold": ["KB-089"], "answer_contains": ["90 օր"], "answerable": true}
+{"qid": "Q077", "question": "Քանի՞ AI կրեդիտ կա Pro պլանում", "language": "hy", "gold": ["KB-090"], "answer_contains": ["500"], "answerable": true}
+{"qid": "Q078", "question": "ArCa քարտով վճարումը մերժվում է, ի՞նչ անեմ", "language": "hy", "gold": ["KB-091"], "answer_contains": ["միջազգային"], "answerable": true}
+{"qid": "Q079", "question": "Ի՞նչ կլինի կայքիս հետ, եթե չեղարկեմ բաժանորդագրությունը", "language": "hy", "gold": ["KB-092"], "answer_contains": ["անվճար պլանի"], "answerable": true}
+{"qid": "Q080", "question": "Как вернуть деньги за подписку?", "language": "ru", "gold": ["KB-093"], "answer_contains": ["14 дней"], "answerable": true}
+{"qid": "Q081", "question": "Сколько действует ссылка для сброса пароля?", "language": "ru", "gold": ["KB-094"], "answer_contains": ["60 минут"], "answerable": true}
+{"qid": "Q082", "question": "Какую A-запись указать для домена?", "language": "ru", "gold": ["KB-095"], "answer_contains": ["203.0.113.10"], "answerable": true}
+{"qid": "Q083", "question": "SSL-сертификат долго висит в статусе Pending", "language": "ru", "gold": ["KB-096"], "answer_contains": ["CAA"], "answerable": true}
+{"qid": "Q084", "question": "Я потерял телефон и резервные коды для двухфакторной аутентификации", "language": "ru", "gold": ["KB-097"], "answer_contains": ["3 рабочих дней"], "answerable": true}
+{"qid": "Q085", "question": "Сколько дней хранятся резервные копии на тарифе Pro?", "language": "ru", "gold": ["KB-098"], "answer_contains": ["30 дней"], "answerable": true}
+{"qid": "Q086", "question": "Как перенести сайт с другого конструктора?", "language": "ru", "gold": ["KB-099"], "answer_contains": ["Import from URL"], "answerable": true}
+{"qid": "Q087", "question": "Сколько стоит тариф Business?", "language": "ru", "gold": ["KB-100"], "answer_contains": ["49"], "answerable": true}
+{"qid": "Q088", "question": "Do you offer phone support on weekends?", "language": "en", "gold": [], "answer_contains": [], "answerable": false}
+{"qid": "Q089", "question": "Can I host a WordPress plugin on my site?", "language": "en", "gold": [], "answer_contains": [], "answerable": false}
+{"qid": "Q090", "question": "What is the maximum number of blog categories?", "language": "en", "gold": [], "answer_contains": [], "answerable": false}
+{"qid": "Q091", "question": "Can I get a dedicated server with root access?", "language": "en", "gold": [], "answer_contains": [], "answerable": false}
+{"qid": "Q092", "question": "Կարո՞ղ եմ կայքը տեղափոխել այլ հոսթինգ FTP-ով", "language": "hy", "gold": [], "answer_contains": [], "answerable": false}
+{"qid": "Q093", "question": "Есть ли у вас партнёрская программа?", "language": "ru", "gold": [], "answer_contains": [], "answerable": false}
