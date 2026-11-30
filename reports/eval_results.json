@@ -1,0 +1,20 @@
+{
+  "pipeline": {
+    "n_articles": 100,
+    "n_chunks": 140,
+    "embedder": "tfidf-char-3-5",
+    "embedder_note": "fallback to TF-IDF because ModuleNotFoundError: No module named 'sentence_transformers'",
+    "answerer": "extractive",
+    "abstain_threshold": 0.25
+  },
+  "answers": {
+    "answer_mode": "hybrid_rerank",
+    "n_answerable": 87,
+    "n_unanswerable": 6,
+    "answer_contains_key_fact": 0.7471264367816092,
+    "cites_a_gold_article": 0.8160919540229885,
+    "mean_groundedness": 1.0,
+    "false_abstention_rate": 0.04597701149425287,
+    "correct_abstention_rate": 0.6666666666666666
+  }
+}
